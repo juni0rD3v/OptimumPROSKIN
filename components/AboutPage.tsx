@@ -8,7 +8,7 @@ const AboutPage: React.FC = () => {
       <section className="relative py-24 bg-gray-900 text-white">
         <div className="absolute inset-0 opacity-30">
           <img 
-            src="https://picsum.photos/1920/800?random=about1" 
+            src="/images/about/os-arcovialoc3.png" 
             alt="Clinic Interior" 
             className="w-full h-full object-cover"
           />
@@ -28,7 +28,7 @@ const AboutPage: React.FC = () => {
           <div className="md:col-span-5 relative">
             <div className="aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl relative">
               <img 
-                src="https://picsum.photos/600/800?random=doctor" 
+                src="/images/about/about-us-message.webp" 
                 alt="Dr. Porfirio P. Tica" 
                 className="w-full h-full object-cover"
               />

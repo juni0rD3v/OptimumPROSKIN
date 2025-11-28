@@ -298,6 +298,7 @@ const App: React.FC = () => {
     loadData();
   };
 
+
   // Hero Slides Data
   const heroSlides = [
     {
@@ -305,7 +306,7 @@ const App: React.FC = () => {
       type: 'brand',
       title: "OPTIMUM SKIN",
       description: "Your partner in achieving your Skin Goals. Optimum Skin is a leading aesthetic provider that leverages innovative technology to enhance beauty and wellness. Our team of experts is dedicated to providing personalized skincare treatments and high-quality products tailored to each client's unique needs.",
-      image: "https://picsum.photos/1000/800?random=hero1", // Placeholder for doctor/device image
+      image: "/images/OS_DR.jpg", // Placeholder for doctor/device image
       ctaText: "Book a Consultation",
       onCtaClick: () => handleOpenBooking(),
       layout: 'image-left' // Text right, Image left
@@ -317,11 +318,23 @@ const App: React.FC = () => {
       title: "ASCE + EXOSOMES",
       headline: "The Secret to Radiant, Healthy Skin",
       description: "According to Dr. Porfirio Tica, ASCE+ Exosomes is a revolutionary new skincare treatment that harnesses the power of exosomes to deliver unparalleled results...",
-      image: "https://picsum.photos/1000/800?random=10",
+      image: "/images/img-5890.jpg", // Placeholder for ASCE + Exosomes image
       ctaText: "Read Full Article",
       onCtaClick: () => handleBlogPostClick(blogPostsData[1]),
       reviews: true,
       layout: 'image-right' // Text left, Image right (original layout)
+    },
+    {
+      id: 3,
+      type: 'brand-feature',
+      subtitle: "",
+      title: "",
+      headline: "ULTHERAPY: The Non-Surgical Secret to Younger and Firmer Skin Get the stunning transformation you've always wanted!",
+      description: "It is effective for treating a wide range of skin concerns, and it delivers natural-looking results without the downtime and risks of surgery. We have 2 exciting packages to choose from: Full Face Ulthera Treatment with 400 Shots and Full Face Plus Ulthera Package with 600 shots. Get as much as 30% off!",
+      image: "/images/treatment/img-5889.jpeg-1-.jpg", // Placeholder for ASCE + Exosomes image
+      ctaText: "Book a Consultation",
+      onCtaClick: () => handleOpenBooking(),
+      layout: 'image-left' // Text left, Image right (original layout)
     }
   ];
 
